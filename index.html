@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PSSM — Country & language preview</title>
+<meta name="description" content="PSSM website enhancement prototype for management review.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="data/content.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="review-bar"><div class="wrap review-inner"><span><strong data-i18n="preview">Design preview</strong><span class="dot"></span><span data-i18n="sampleNotice">Illustrative chapter data · not the live website</span></span><a href="https://www.pssmovement.org/" target="_blank" rel="noopener noreferrer" data-i18n="official">Official website ↗</a></div></div>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="#main" aria-label="PSSM">
+<span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text"><strong>PSSM</strong><small data-i18n="brand">Pyramid Spiritual Societies Movement</small></span>
+</a>
+<nav class="primary-nav" aria-label="Main navigation" data-i18n-aria="mainNav">
+<a href="#meditation" data-i18n="navMeditation">Meditation</a><a href="#about" data-i18n="navAbout">About PSSM</a><a href="#events" data-i18n="navEvents">Events</a><a href="#centres" data-i18n="navCentres">Centres</a></nav>
+<div class="selectors">
+<div class="select-group"><label for="country" data-i18n="country">Country / chapter</label><select id="country"><option value="IN" data-i18n="india">India</option><option value="US" data-i18n="usa">United States</option></select></div>
+<div class="select-group"><label for="language" data-i18n="language">Language</label><select id="language"><option value="en">English</option><option value="te">తెలుగు</option></select></div>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow" data-i18n="heroKicker">Meditation · Spirituality · Service</p>
+<h1 data-i18n="heroTitle">A peaceful mind.<br>A connected world.</h1>
+<p class="hero-description" data-i18n="heroBody">Discover Anapanasati meditation, explore spiritual wisdom, and connect with a community near you.</p>
+<div class="hero-actions"><a class="button primary" href="#meditation" data-i18n="begin">Begin meditation</a><a class="button secondary" href="#chapter" data-i18n="explore">Explore your chapter</a></div>
+</div>
+<figure class="hero-visual"><img src="assets/meditation-pavilion.webp" alt="Illustration of a pyramid meditation pavilion in a tranquil landscape" data-i18n-alt="heroAlt" width="1500" height="1000" fetchpriority="high"><figcaption data-i18n="concept">Concept illustration</figcaption></figure>
+</div>
+</section>
+<section id="chapter" class="chapter-section" aria-labelledby="chapter-name">
+<div class="wrap chapter-panel">
+<div class="chapter-overview">
+<div class="chapter-icon" id="chapter-flag" aria-hidden="true">🇮🇳</div>
+<div><p class="eyebrow" data-i18n="localChapter">Your selected chapter</p><h2 id="chapter-name"></h2><p id="chapter-description"></p></div>
+</div>
+<div class="chapter-meta"><p id="chapter-status" aria-live="polite"></p><button class="text-button" id="share" type="button" data-i18n="share">Copy review link</button><span id="share-status" class="visually-hidden" role="status"></span></div>
+</div>
+</section>
+<section class="wrap section" id="events">
+<div class="section-head"><div><p class="eyebrow" data-i18n="eventsKicker">Practice together</p><h2 data-i18n="eventsTitle">Meditation & events</h2></div><span class="sample-pill" data-i18n="sample">Sample data</span></div>
+<p id="events-intro" class="section-description"></p>
+<div id="event-cards" class="card-grid"></div>
+</section>
+<section class="centres-section" id="centres"><div class="wrap section">
+<div class="section-head"><div><p class="eyebrow" data-i18n="centresKicker">Find community</p><h2 data-i18n="centresTitle">Meditation centres</h2></div><span class="sample-pill" data-i18n="sample">Sample data</span></div>
+<p id="centres-intro" class="section-description"></p>
+<div id="centre-cards" class="card-grid centres-grid"></div>
+</div></section>
+<section class="wrap section meditation" id="meditation">
+<div class="meditation-intro"><p class="eyebrow" data-i18n="learnKicker">Anapanasati meditation</p><h2 data-i18n="learnTitle">Start with your breath.</h2><p class="section-description" data-i18n="learnBody">Anapanasati is the practice of gently attending to the natural breath. Begin in a comfortable, quiet place.</p><a class="text-link" href="https://www.pssmovement.org/meditation/" target="_blank" rel="noopener noreferrer" data-i18n="officialMeditation">Read more on the official site ↗</a></div>
+<ol class="steps" id="meditation-steps"></ol>
+</section>
+<section id="about" class="about-section"><div class="wrap about-inner"><div><p class="eyebrow" data-i18n="aboutKicker">A global movement</p><h2 data-i18n="aboutTitle">Pyramid Spiritual Societies Movement</h2></div><div><p data-i18n="aboutBody">PSSM brings together independent voluntary spiritual communities that promote meditation, vegetarianism, spiritual study and service.</p><a class="text-link" href="https://www.pssmovement.org/about-pssm/" target="_blank" rel="noopener noreferrer" data-i18n="officialAbout">About PSSM on the official website ↗</a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span><strong>PSSM</strong> · <span data-i18n="footer">Website enhancement preview</span></span><span data-i18n="footerNotice">No live registrations, payments or personal data are collected.</span></div></footer>
+<noscript><p>Please enable JavaScript to use the country and language selectors in this preview.</p></noscript>
+</body>
+</html>
